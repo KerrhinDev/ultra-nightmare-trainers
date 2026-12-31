@@ -1,0 +1,15 @@
+name: Something is broken
+description: The game or the server crashed, or the mod does something it should not
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: "What happened?", description: "What were you doing, and what did you expect instead? English or Italian are both fine."}
+    validations: {required: true}
+  - type: input
+    id: versions
+    attributes: {label: Versions, description: "Ultra Nightmare Trainers, Fabric or NeoForge, and Cobblemon", placeholder: "2.0.0 / NeoForge 21.1.197 / 1.8.4"}
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes: {label: Crash report or log, description: "For a strange choice, the server log with logDecisions set to true. For a crash, the newest file from the crash-reports folder"}
